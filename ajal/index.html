@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>yetm negrla</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔎Retsept qidiruvchisi</h1>
+            <p class="subtitle">Dunyo bo'ylab mazali retseptlarni kashf eting</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Retseptlarni qidirish..." >
+    <button id="searchBtn">Search</button>
+            </div>
+            
+            <div class="filters">
+                <select id="tagFilter">
+                    <option value="">All Tags</option>
+                </select>
+                <select id="mealTypeFilter">
+                    <option value="">All Meal Types</option>
+                    <option value="Breakfast">Breakfast</option>
+                    <option value="Lunch">Lunch</option>
+                    <option value="Dinner">Dinner</option>
+                    <option value="Snack">Snack</option>
+                    <option value="Dessert">Dessert</option>
+                </select>
+                <select id="sortBy">
+                    <option value="">Sort By</option>
+                    <option value="name">Name</option>
+                    <option value="rating">Rating</option>
+                    <option value="caloriesPerServing">Calories</option>
+                </select>
+                <button id="clearFilters">Clear Filters</button>
+            </div>
+        </div>
+
+        <div class="loading" id="loading">Loading recipes...</div>
+        <div class="error" id="error"></div>
+
+        <div class="recipes-grid" id="recipesGrid"></div>
+
+        <div class="pagination" id="pagination"></div>
+    </div>
+
+    <div class="modal" id="recipeModal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
